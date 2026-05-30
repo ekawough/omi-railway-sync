@@ -1,0 +1,12 @@
+{
+  "name": "omi-railway-sync",
+  "version": "1.0.0",
+  "description": "Cron worker: pull Omi memories → commit to empire-memory on GitHub",
+  "main": "worker.js",
+  "scripts": {
+    "start": "node worker.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

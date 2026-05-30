@@ -1,0 +1,8 @@
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+# Railway Cron: runs every 30 minutes
+cronSchedule = "*/30 * * * *"
+startCommand = "node worker.js"
+restartPolicyType = "NEVER"
